@@ -1,0 +1,13 @@
+🟢 Opening Snapdeal
+🟢 Searching Bluetooth Headphones
+🟢 Sorting by Popularity
+🟢 Applying price filter ₹700 - ₹1400
+🟢 Extracting top 5 products
+
+🔷 Top 5 Bluetooth Headphones (₹700–₹1400)
+
+1. CL4320 - Rs. 852
+2. Portronics Muffs M2 Type C Bluetooth Headphone Over Ear 40 Hours Playback Voice assistant,Fast charging IPX4(Splash & Sweat Proof) White - Rs. 840
+3. VERONIC D88 OWS Open Ear TWS Earbuds | 45 Hrs of Playtime | Bluetooth v5.4 with AI-ENC | Skin Friendly Ear Hook | Environmental Awareness | 45ms Low Latency Gaming | IPX5 Water & Sweat Resistant - Rs. 773
+4. VEHOP D88 OWS Open Ear TWS Earbuds | 45 Hrs of Playtime | Bluetooth v5.4 with AI-ENC | Skin Friendly Ear Hook | Environmental Awareness | 45ms Low Latency Gaming | IPX5 Water & Sweat Resistant | - Rs. 743
+5. VERONIC CARBON Active Noise Cancellation TWS | ~32dB ANC & Transparency Mode | Upto 40Hrs Playtime | Bluetooth V5.4 | Quad Mics with AI-ENC | 40ms Low Latency Gaming | Breathing LED Lights Truly Wireless Earbuds - Rs. 830

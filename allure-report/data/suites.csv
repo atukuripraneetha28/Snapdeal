@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","13562","Sort by Popularity + Apply Price Filter + Extract Top 5","webkit","2026-02-03","passed","2026-02-03","Gadgets Automation - Snapdeal","gadgetsAutomation.spec.ts","",""
+"","12602","Sort by Popularity + Apply Price Filter + Extract Top 5","chromium","2026-02-03","passed","2026-02-03","Gadgets Automation - Snapdeal","gadgetsAutomation.spec.ts","",""
+"","12183","Sort by Popularity + Apply Price Filter + Extract Top 5","firefox","2026-02-03","passed","2026-02-03","Gadgets Automation - Snapdeal","gadgetsAutomation.spec.ts","",""
